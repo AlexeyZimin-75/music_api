@@ -1,0 +1,15 @@
+.settings-card {
+    padding: 22px;
+    margin: 18px 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+.settings-card h2 { font-size: 20px; margin: 0 0 14px; }
+.settings-card p { color: var(--muted); line-height: 1.65; font-size: 13px; }
+.settings-card .music-filter { margin: 15px 0; }
+.settings-card a:not(.secondary-button) { color: var(--accent); text-decoration: underline; }
+.settings-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 18px 0; }
+.settings-actions .danger-button { margin: 0; }
+.settings-message { background: #29213e; color: #d7c6ff; padding: 15px; border-radius: 10px; }
+@media (max-width: 650px) { .settings-card { padding: 16px; } .settings-actions > *:not(input) { flex: 1; text-align: center; } }
